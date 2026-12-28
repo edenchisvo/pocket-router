@@ -28,14 +28,14 @@ Everything is free to try for 14 days, and only days when the app runs count. Af
 
 **If you used version 0.1.0, everything stays free on that phone.** Install the new version over the old one. Uninstalling the app first would lose this.
 
-To buy Pro, open Settings > Pocket Router Pro in the app. You can pay by mobile money now, and card payment is coming soon. You can have a full refund within 14 days, for any reason: see the [refund policy](https://edenchisvo.github.io/pocket-router/refunds.html).
+To buy Pro, open Settings > Pocket Router Pro in the app. You can pay by card or by mobile money. Cards are not accepted from every country, including Zimbabwe, so use mobile money if yours is missing. You can have a full refund within 14 days, for any reason: see the [refund policy](https://edenchisvo.github.io/pocket-router/refunds.html).
 
 ## Which one to download
 Both do the same things. If you are not sure, choose the standard edition.
 
 | | Standard edition | Shizuku edition |
 |---|---|---|
-| File | `PocketRouter-0.2.0.apk` | `PocketRouter-0.2.0-shizuku.apk` |
+| File | `PocketRouter-0.2.1.apk` | `PocketRouter-0.2.1-shizuku.apk` |
 | Needs another app | No | Yes, [Shizuku](https://shizuku.rikka.app/) |
 | Setup | Three guided steps and a 6-digit code | Start Shizuku, then allow Pocket Router |
 | After a phone restart | Reconnects by itself on a Wi-Fi network it knows | Shizuku usually has to be started again |
@@ -54,7 +54,7 @@ You need Android 11 or newer.
 - **Your network's rules still apply.** Some mobile plans limit or charge for hotspot use.
 
 ## Privacy
-There are no accounts, adverts or tracking, and your settings stay on the phone. Once a day the app downloads one small file from this page to see if there is a new version. You can turn that off in About. If you buy Pro by mobile money, the unlock code is checked on the phone. The [privacy page](https://edenchisvo.github.io/pocket-router/privacy.html) has the details.
+There are no accounts, adverts or tracking, and your settings stay on the phone. Once a day the app downloads one small file from this page to see if there is a new version. You can turn that off in About. If you buy Pro by card, the app sends your key and a code for this phone to Dodo Payments when you enter it, about once a week after that, and when you remove it. Mobile money codes are checked on the phone. The [privacy page](https://edenchisvo.github.io/pocket-router/privacy.html) has the details.
 
 Reading and sending texts from the admin page is off unless you turn it on. While it is on, anyone with the admin password can read the phone's texts, including bank codes.
 
