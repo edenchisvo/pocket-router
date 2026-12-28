@@ -1,0 +1,67 @@
+@font-face{font-family:Barlow;src:url(barlow.woff) format("woff");font-weight:500;font-display:swap}
+:root{color-scheme:light dark;--bg:#f4f5f7;--card:#fff;--ink:#101214;--soft:#59606a;--line:#d9dde3;--blue:#1546e0;--link:#1546e0}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0d0f;--card:#17191c;--ink:#f2f3f5;--soft:#9aa1ab;--line:#2c3036;--link:#8ca6ff}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,.brand,.price{font-family:Barlow,system-ui,sans-serif;font-weight:500;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.5rem,6vw,4.25rem);letter-spacing:-.01em;margin:0 0 1.25rem}
+h2{font-size:clamp(1.75rem,3.5vw,2.5rem);margin:0 0 1rem}
+h3{font-size:1.25rem;margin:0 0 .35rem}
+p{margin:0 0 1rem;max-width:62ch}
+a{color:var(--link);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #f5b324;outline-offset:3px;border-radius:6px}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+.top{background:var(--blue);color:#fff}
+.top a{color:#fff}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.25rem 1.75rem;padding-top:1.25rem;padding-bottom:1.25rem}
+.brand{font-size:1.25rem;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+nav{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+nav a:hover,footer a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:end;padding-top:3rem}
+.hero>div:first-child{padding-bottom:5rem;align-self:center}
+.hero p{font-size:1.2rem;max-width:36ch}
+.hero .small{font-size:1rem;opacity:.88;max-width:44ch}
+.shot{border:1px solid var(--line);border-radius:22px;overflow:hidden;max-width:300px;width:100%;margin:0 auto}
+.hero .shot{border:1px solid rgba(255,255,255,.35);border-bottom:0;border-radius:22px 22px 0 0;aspect-ratio:720/1180}
+.hero .shot img{width:100%}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.75rem 0 1.25rem}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 1.5rem;border-radius:14px;font-weight:600;text-decoration:none;background:var(--blue);color:#fff}
+.top .btn{background:#fff;color:#1546e0}
+.top .btn.two{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+section{padding:5rem 0}
+section+section{border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.split.flip .shot{order:-1}
+.list{list-style:none;margin:1.5rem 0 0;padding:0}
+.list li{padding:1rem 0;border-top:1px solid var(--line)}
+.tag{display:inline-block;font:600 .8rem/1.5 system-ui,sans-serif;color:var(--soft);border:1px solid var(--soft);border-radius:6px;padding:0 .4rem;margin-left:.5rem;vertical-align:.15em}
+.nb{white-space:nowrap}
+.list li>span,.soft{color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin:2rem 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--link);padding-top:1rem}
+.steps h3::before{content:counter(s) ". "}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2rem}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2rem}
+.price{font-size:3rem;margin:0}
+.plan ul,.doc ul{padding-left:1.2rem;margin:1rem 0 0}
+.plan li,.doc li{margin:.4rem 0}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:2rem 4rem;margin-top:3rem}
+.pay ol{padding-left:1.2rem;margin:.5rem 0 0}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:2rem 4rem;margin-top:2rem}
+.notes p{margin:0}
+.doc{padding:4rem 1.5rem 5rem;max-width:46rem}
+.doc h1{font-size:clamp(2.25rem,5vw,3.25rem)}
+.doc h2{font-size:1.5rem;margin:2.5rem 0 .5rem}
+.doc ul{margin-bottom:1rem}
+footer{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--soft)}
+footer nav{margin:0 0 1rem}
+@media(max-width:760px){
+.hero,.split,.steps,.plans,.pay,.notes{grid-template-columns:1fr}
+.hero{padding-top:1.5rem;gap:1rem}.hero>div:first-child{padding-bottom:1.5rem}
+.hero .shot{aspect-ratio:720/900;max-width:270px}
+section{padding:3.5rem 0}.split{gap:2.5rem}.split.flip .shot{order:0}
+.pay,.notes{gap:2rem}.plan{padding:1.5rem}}
